@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-09
+
 ### Changed
 
 - Trademark notice: Rainforest Eagle and its logo are trademarks of their respective owner
@@ -90,7 +92,8 @@ the notes of the version's GitHub Release.
 - Documentation in English and French; `LICENSE` (Apache-2.0) and
   `THIRD_PARTY_NOTICES.md` (aioeagle, Apache-2.0), shipped in the image.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-rainforest-eagle/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-rainforest-eagle/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/LM1LC3N7/gladys-rainforest-eagle/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-rainforest-eagle/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-rainforest-eagle/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-rainforest-eagle/compare/v0.1.1...v0.1.2
