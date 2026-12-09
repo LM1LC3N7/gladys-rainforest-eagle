@@ -128,3 +128,5 @@ Rien ne sort de votre réseau : l'intégration ne parle qu'à l'Eagle, en HTTP
 local, et ne suit aucune redirection. Le code d'installation circule en clair
 sur votre réseau local (HTTP Basic), comme pour tout client de cette API
 locale.
+
+Rainforest Eagle et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec le titulaire de Rainforest Eagle ni approuvée par lui.

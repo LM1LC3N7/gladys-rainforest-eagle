@@ -118,6 +118,7 @@
 - **States per minute**: a sliding budget of 270 states over 60 s, taken
   before each publication.
 - **Gladys version**: `>=5.3.0` for the catalog countries (the energy features need 5.2.0, like the other energy integrations).
+- No logo (2026-12-09): rainforestautomation.com answers a Cloudflare challenge (403, page unreadable, anti-bot not bypassed); no logo, no owner read (fallback 'their respective owner').
 
 ## Ideas
 

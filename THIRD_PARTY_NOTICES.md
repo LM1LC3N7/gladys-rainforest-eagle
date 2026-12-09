@@ -52,3 +52,5 @@ and [gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor); the
 fingerprint of refused credentials kept in `/data` (`src/store.js`) from
 [gladys-air-q](https://github.com/LM1LC3N7/gladys-air-q). Same project,
 Apache-2.0.
+
+Rainforest Eagle and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by the owner of Rainforest Eagle.

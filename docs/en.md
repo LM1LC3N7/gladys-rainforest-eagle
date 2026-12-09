@@ -119,3 +119,5 @@ ever counted, the consumption index goes through a guard:
 Nothing leaves your network: the integration only talks to the Eagle, over
 local HTTP, and follows no redirect. The install code travels in clear text
 on your local network (HTTP Basic), as for any client of this local API.
+
+Rainforest Eagle and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by the owner of Rainforest Eagle.
